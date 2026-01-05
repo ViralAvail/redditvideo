@@ -1,0 +1,8 @@
+{
+  "name": "RedditFlow Pro Studio",
+  "description": "Create viral Reddit-style videos with AI-generated stories, TTS, and satisfying background visuals.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ]
+}
